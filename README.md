@@ -10,7 +10,7 @@ AI 코딩 에이전트(Claude Code, Codex)용 웹사이트 점검 스킬. AI로 
 
 | 영역 | 항목 |
 |---|---|
-| 정보 노출 | HTML·CSS·JS 주석 속 작업 메모, 코드에 직접 들어간 개인정보(휴대폰·주민번호·개인 메일), 내부 경로·스테이징 주소, 공개된 소스맵과 그 안의 원본 코드(`sourcesContent`) |
+| 정보 노출 | HTML·CSS·JS 주석 속 작업 메모, 키워드가 없어도 문장으로 된 HTML 주석 전부(확인 등급), 코드에 직접 들어간 개인정보(휴대폰·주민번호·개인 메일), 내부 경로·스테이징 주소, 공개된 소스맵과 그 안의 원본 코드(`sourcesContent`) |
 | 비밀키 노출 | OpenAI·Anthropic·Stripe·AWS·GitHub·Slack·메일 발송(SendGrid·Resend·Brevo·Mailgun) 키 형식, Supabase 키의 역할 판별(JWT 해독으로 공개용 `anon`과 관리자용 `service_role` 구분), `sb_secret_` |
 | 전송 구간 보안 | HTTPS 적용, HTTP→HTTPS 자동 전환, 혼합 콘텐츠 |
 | 보안 헤더 | HSTS, CSP, X-Content-Type-Options, Referrer-Policy, 클릭재킹 방지(X-Frame-Options·`frame-ancestors`), 세션 쿠키 속성(`Secure`·`HttpOnly`·`SameSite`) |
