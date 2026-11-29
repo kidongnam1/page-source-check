@@ -594,11 +594,15 @@ def git(folder, *args):
         return ""
 
 
+# 이 스킬 폴더 자체(탐지 규칙이 든 scan.py 등)는 점검 대상에서 뺀다. 프로젝트 안에 스킬을 설치해도 자기 규칙을 '비밀값'으로 잡지 않게.
+SELF_DIR = os.path.realpath(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+
 def scan_folder(folder):
     n = 0
     texts = {}
     for dp, dn, fn in os.walk(folder):
-        dn[:] = [d for d in dn if d not in SKIP_DIRS]
+        dn[:] = [d for d in dn if d not in SKIP_DIRS and os.path.realpath(os.path.join(dp, d)) != SELF_DIR]
         for f in fn:
             path = os.path.join(dp, f)
             rel = os.path.relpath(path, folder)
