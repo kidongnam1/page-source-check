@@ -30,7 +30,7 @@ python3 <이 스킬 폴더>/scripts/scan.py <프로젝트 폴더>          # 코
 
 | 구분 | 항목 |
 |---|---|
-| 소스 | 작업 메모 주석(대표님 지시, 고객 요청, 날짜, TODO, 테스트), 주석·스크립트 속 휴대폰 번호, 주민번호 형식, 개인 메일, 내부 경로 |
+| 소스 | 작업 메모 주석(대표님 지시, 고객 요청, 날짜, TODO, 테스트), 키워드가 없어도 사람이 쓴 문장인 HTML 주석 전부(확인 등급), 주석·스크립트 속 휴대폰 번호, 주민번호 형식, 개인 메일, 내부 경로 |
 | 비밀키 | OpenAI·Anthropic·Stripe·AWS·GitHub·Slack 키, Supabase service_role·secret 키(키 안의 역할을 읽어 공개용 anon 키와 구분), 비밀번호처럼 보이는 값 |
 | 빌드 | 소스맵(.map) 공개 여부와 그 안의 원본 코드, 오래된 jQuery·Bootstrap·AngularJS·Lodash |
 | 전송 | HTTPS 여부, HTTP로 열릴 때 HTTPS로 넘어가는지, 혼합 콘텐츠 |
